@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/DiaryWidget" android:id="@+id/widget_root" android:orientation="vertical">
+    <LinearLayout style="@style/DiaryWidgetSummary" android:layout_height="0dp"
+        android:layout_weight="1">
+        <LinearLayout android:id="@+id/widget_counts" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="horizontal" android:visibility="gone">
+            <LinearLayout android:id="@+id/widget_day_group" style="@style/WidgetCompactCount">
+                <TextView android:id="@+id/widget_day_label" style="@style/WidgetCompactCountLabel"
+                    android:text="@string/widget_day" />
+                <TextView android:id="@+id/widget_day_value" style="@style/WidgetCompactCountValue"
+                    android:text="@string/widget_zero" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/widget_week_group" style="@style/WidgetCompactCount">
+                <TextView android:id="@+id/widget_week_label" style="@style/WidgetCompactCountLabel"
+                    android:text="@string/widget_week_short" android:contentDescription="@string/widget_week" />
+                <TextView android:id="@+id/widget_week_value" style="@style/WidgetCompactCountValue"
+                    android:text="@string/widget_zero" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/widget_month_group" style="@style/WidgetCompactCount">
+                <TextView android:id="@+id/widget_month_label" style="@style/WidgetCompactCountLabel"
+                    android:text="@string/widget_month_short" android:contentDescription="@string/widget_month" />
+                <TextView android:id="@+id/widget_month_value" style="@style/WidgetCompactCountValue"
+                    android:text="@string/widget_zero" />
+            </LinearLayout>
+        </LinearLayout>
+        <include layout="@layout/widget_metrics" />
+    </LinearLayout>
+    <include layout="@layout/widget_actions" />
+</LinearLayout>

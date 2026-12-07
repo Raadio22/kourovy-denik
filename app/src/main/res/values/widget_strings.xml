@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">Kouřový deník</string>
+    <string name="widget_settings_title">Nastavení widgetu</string>
+    <string name="widget_description">Čas od poslední cigarety, dnešní cíl a volitelné statistiky. Mám chuť otevře odpočet a tlačítko + zapíše cigaretu.</string>
+</resources>

@@ -1,0 +1,17 @@
+.gradle/
+.idea/
+build/
+local.properties
+*.iml
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.dpapi
+*.apk
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+.env
+/.codex-attachments/

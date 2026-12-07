@@ -1,0 +1,6 @@
+<resources>
+    <style name="DiaryTheme" parent="@style/DiaryBaseTheme">
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:navigationBarColor">@color/amber_surface</item>
+    </style>
+</resources>

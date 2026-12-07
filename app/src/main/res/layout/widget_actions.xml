@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="48dp"
+    android:orientation="horizontal" android:gravity="center_vertical">
+    <TextView android:id="@+id/widget_craving" android:layout_width="0dp" android:layout_weight="1"
+        android:layout_height="48dp" android:layout_marginEnd="4dp"
+        android:background="@drawable/widget_craving_background"
+        android:gravity="center" android:text="@string/widget_craving"
+        android:textColor="@color/amber_ink" android:textSize="13sp"
+        android:textStyle="bold" android:maxLines="2" />
+    <TextView android:id="@+id/widget_add" android:layout_width="48dp"
+        android:layout_height="48dp" android:background="@drawable/widget_add_background"
+        android:gravity="center" android:text="@string/widget_add_sign"
+        android:textColor="@color/amber_surface" android:textSize="28sp"
+        android:contentDescription="@string/widget_add" />
+    <ImageView android:id="@+id/widget_configure" android:layout_width="48dp"
+        android:layout_height="48dp" android:padding="14dp" android:src="@drawable/widget_settings"
+        android:contentDescription="@string/widget_configure" />
+</LinearLayout>

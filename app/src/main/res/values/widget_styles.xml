@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="DiaryWidget">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:background">@drawable/widget_background</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:paddingTop">3dp</item>
+        <item name="android:paddingBottom">5dp</item>
+    </style>
+    <style name="DiaryWidgetSummary">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+    </style>
+    <style name="WidgetMetric">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">@color/amber_ink</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+    <style name="WidgetInlineMetric" parent="WidgetMetric">
+        <item name="android:layout_width">wrap_content</item>
+    </style>
+    <style name="WidgetCompactCount">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+    <style name="WidgetCompactCountLabel" parent="WidgetInlineMetric">
+        <item name="android:layout_marginEnd">2dp</item>
+        <item name="android:textSize">10sp</item>
+    </style>
+    <style name="WidgetCompactCountValue" parent="WidgetMetric">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="WidgetRoomyCount" parent="WidgetCompactCount">
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">start</item>
+    </style>
+    <style name="WidgetRoomyCountLabel" parent="WidgetMetric">
+        <item name="android:textSize">13sp</item>
+    </style>
+    <style name="WidgetRoomyCountValue" parent="WidgetMetric">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

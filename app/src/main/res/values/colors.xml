@@ -1,0 +1,8 @@
+<resources>
+    <color name="amber_ink">#382B1D</color>
+    <color name="amber_bronze">#725321</color>
+    <color name="amber_paper">#F8F5ED</color>
+    <color name="amber_surface">#FFFCF6</color>
+    <color name="amber_gradient_start">#E9DFC8</color>
+    <color name="amber_gradient_end">#CFBA90</color>
+</resources>

@@ -1,0 +1,30 @@
+<resources>
+    <string name="widget_day">Dnes</string>
+    <string name="widget_week">Týden</string>
+    <string name="widget_week_short">Týd.</string>
+    <string name="widget_month">Měsíc</string>
+    <string name="widget_month_short">Měs.</string>
+    <string name="widget_zero" translatable="false">0</string>
+    <string name="widget_cost">Útrata dnes · %1$s</string>
+    <string name="widget_initial_cost">Útrata dnes · 0 Kč</string>
+    <string name="widget_since">Od poslední</string>
+    <string name="widget_since_roomy">Od poslední cigarety</string>
+    <string name="widget_no_last">Zatím žádná</string>
+    <string name="widget_future_last">Budoucí záznam</string>
+    <string name="widget_configure">Nastavení widgetu</string>
+    <string name="widget_add">Přidat jednu cigaretu</string>
+    <string name="widget_add_sign" translatable="false">+</string>
+    <string name="widget_craving">Mám chuť</string>
+    <string name="widget_craving_active">Pokračovat</string>
+    <string name="widget_craving_active_desc">Pokračovat v odpočtu chuti</string>
+    <string name="widget_goal_none">Dnešní cíl · nenastavený</string>
+    <string name="widget_goal_lunch">Cíl · hodina po obědě</string>
+    <string name="widget_goal_lunch_running">Po obědě · běží hodina</string>
+    <string name="widget_goal_lunch_reached">Po obědě · 60 min ✓</string>
+    <string name="widget_goal_lunch_interrupted">Po obědě · %1$d z 60 min</string>
+    <string name="widget_goal_smoke_free">Cíl · den bez cigarety</string>
+    <string name="widget_goal_smoke_free_reached">Den bez cigarety ✓</string>
+    <string name="widget_goal_smoke_free_interrupted">Cíl · dnes přerušen</string>
+    <string name="widget_goal_smoke_free_unconfirmed">Den bez cigarety · potvrď</string>
+</resources>
+
